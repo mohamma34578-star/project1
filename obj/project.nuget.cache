@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "D89hcA112qw=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\user\\Desktop\\proooooooooo\\WatthaqArchiveSystem\\WatthaqArchiveSystem\\WatthaqArchiveSystem.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\user\\.nuget\\packages\\bcrypt.net-next\\4.0.3\\bcrypt.net-next.4.0.3.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\stub.system.data.sqlite.core.netstandard\\1.0.119\\stub.system.data.sqlite.core.netstandard.1.0.119.nupkg.sha512",
+    "C:\\Users\\user\\.nuget\\packages\\system.data.sqlite.core\\1.0.119\\system.data.sqlite.core.1.0.119.nupkg.sha512"
+  ],
+  "logs": []
+}
