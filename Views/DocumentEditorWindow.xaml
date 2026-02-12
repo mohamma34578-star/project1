@@ -1,0 +1,36 @@
+﻿<Window x:Class="WatthaqArchiveSystem.Views.DocumentEditorWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="محرر الوثائق" Height="500" Width="600"
+        WindowStartupLocation="CenterOwner" ResizeMode="NoResize"
+        Background="{StaticResource BackgroundBrush}">
+
+    <Border Background="White" Margin="20" CornerRadius="10" Padding="30">
+        <StackPanel>
+            <TextBlock Text="تفاصيل الوثيقة" FontSize="20" FontWeight="Bold" Margin="0,0,0,20"/>
+
+            <TextBlock Text="العنوان" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,5"/>
+            <TextBox x:Name="TitleTextBox" Margin="0,0,0,15"/>
+
+            <TextBlock Text="الفئة" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,5"/>
+            <ComboBox x:Name="CategoryComboBox" Height="40" Margin="0,0,0,15"/>
+
+            <TextBlock Text="الوصف" Foreground="{StaticResource TextSecondaryBrush}" Margin="0,5"/>
+            <TextBox x:Name="DescriptionTextBox" Height="80" TextWrapping="Wrap" AcceptsReturn="True" Margin="0,0,0,15"/>
+
+            <Grid Margin="0,0,0,20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+                <TextBox x:Name="FilePathTextBox" IsReadOnly="True" Background="#F1F5F9"/>
+                <Button Grid.Column="1" Content="اختر ملف" Margin="10,0,0,0" Click="BrowseFile_Click" Style="{StaticResource MainButtonStyle}"/>
+            </Grid>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="إلغاء" Background="Transparent" Foreground="#64748B" Click="Cancel_Click"/>
+                <Button Content="حفظ الوثيقة" Style="{StaticResource MainButtonStyle}" Margin="10,0,0,0" Click="Save_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>
